@@ -12,7 +12,7 @@ It doesn't host or provide any video. It plays your own files, links you open, a
 | **Windows** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.1/Airplayn-2.0.0-beta.1-windows-setup.exe) | 64-bit Windows 10 or 11 |
 | **Linux** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.1/airplayn-2.0.0-beta.1-linux-amd64.deb) | Ubuntu 24.04, Debian 13 or newer, 64-bit Intel or AMD |
 
-The Windows and Linux apps are new and still being tested. [What's known to be missing or untested](https://github.com/natekalos/airplayn-downloads/releases/tag/v2.0.0-beta.1)
+The Windows and Linux apps are new and still being tested. [What's known to be missing or untested](notes/2.0.0-beta.1.md)
 
 ## Install
 
@@ -26,7 +26,7 @@ The Windows and Linux apps are new and still being tested. [What's known to be m
 sudo apt install ./airplayn-2.0.0-beta.1-linux-amd64.deb
 ```
 
-To check a download, compare its SHA-256 with the one on its release page.
+To check a download, compare its SHA-256 with the one in its notes: [1.3](notes/1.3.md), [2.0 beta 1](notes/2.0.0-beta.1.md).
 
 ## Privacy
 
