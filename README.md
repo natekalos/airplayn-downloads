@@ -9,8 +9,8 @@ It doesn't host or provide any video. It plays your own files, links you open, a
 | | Download | Works on |
 |---|---|---|
 | **Mac** | [Airplayn 1.3](https://github.com/natekalos/airplayn-downloads/releases/download/v1.3/Airplayn-1.3.dmg) | macOS 13.5 or later, Apple silicon and Intel |
-| **Windows** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.1/Airplayn-2.0.0-beta.1-windows-setup.exe) | 64-bit Windows 10 or 11 |
-| **Linux** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.1/airplayn-2.0.0-beta.1-linux-amd64.deb) | Ubuntu 24.04, Debian 13 or newer, 64-bit Intel or AMD |
+| **Windows** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v1.3/Airplayn-2.0.0-beta.1-windows-setup.exe) | 64-bit Windows 10 or 11 |
+| **Linux** (preview) | [Airplayn 2.0 beta 1](https://github.com/natekalos/airplayn-downloads/releases/download/v1.3/airplayn-2.0.0-beta.1-linux-amd64.deb) | Ubuntu 24.04, Debian 13 or newer, 64-bit Intel or AMD |
 
 The Windows and Linux apps are new and still being tested. [What's known to be missing or untested](notes/2.0.0-beta.1.md)
 
