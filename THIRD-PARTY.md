@@ -17,7 +17,7 @@ The Mac downloads need one file for both kinds of Mac, so Jellyfin's Apple silic
 | ffmpeg, ffprobe 8.1.3-2 | [GPL version 3](licenses/GPL-3.0.txt) | Above |
 | Node.js 26.15.1 | [MIT, with other licenses for its parts](licenses/node-LICENSE.txt) | https://github.com/nodejs/node/tree/v26.15.1 |
 
-## Airplayn 2.0 for Windows, Linux and Mac (preview)
+## Airplayn 2.0 for Windows and Linux
 
 The interface is made with [Slint](https://slint.dev), used under its royalty-free license.
 
@@ -30,6 +30,6 @@ The interface is made with [Slint](https://slint.dev), used under its royalty-fr
 | Inter (font) | [SIL Open Font License 1.1](licenses/LICENSE-Inter.txt) | https://github.com/rsms/inter |
 | Framework7 Icons | [MIT](licenses/LICENSE-framework7-icons.txt) | https://github.com/framework7io/framework7-icons |
 
-The Rust libraries inside the app are listed in the app's own license folder, with their license texts: `licenses` beside the app on Windows, `/usr/share/doc/airplayn` on Linux, and `Contents/Resources/licenses` inside Airplayn 2 on a Mac (Control-click the app and choose **Show Package Contents**).
+The Rust libraries inside the app are listed in the app's own license folder, with their license texts: `licenses` beside the app on Windows, and `/usr/share/doc/airplayn` on Linux.
 
 One of them, option-ext 0.2.0, is under the Mozilla Public License 2.0. It is unmodified, and its source code is at https://crates.io/crates/option-ext/0.2.0.
