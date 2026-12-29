@@ -9,11 +9,11 @@ It doesn't host or provide any video. It plays your own files, links you open, a
 | | Download | Works on |
 |---|---|---|
 | **Mac** | [Airplayn 1.3](https://github.com/natekalos/airplayn-downloads/releases/download/v1.3/Airplayn-1.3.dmg) | macOS 13.5 or later, Apple silicon and Intel |
-| **Mac** (preview) | [Airplayn 2.0 beta 3](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.3/Airplayn-2.0.0-beta.3-mac.dmg) | macOS 13.5 or later, Apple silicon and Intel |
-| **Windows** (preview) | [Airplayn 2.0 beta 3](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.3/Airplayn-2.0.0-beta.3-windows-setup.exe) | 64-bit Windows 10 or 11 |
-| **Linux** (preview) | [Airplayn 2.0 beta 3](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.3/airplayn-2.0.0-beta.3-linux-amd64.deb) | Ubuntu 24.04, Debian 13 or newer, 64-bit Intel or AMD |
+| **Mac** (preview) | [Airplayn 2.0 beta 5](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.5/Airplayn-2.0.0-beta.5-mac.dmg) | macOS 13.5 or later, Apple silicon and Intel |
+| **Windows** (preview) | [Airplayn 2.0 beta 5](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.5/Airplayn-2.0.0-beta.5-windows-setup.exe) | 64-bit Windows 10 or 11 |
+| **Linux** (preview) | [Airplayn 2.0 beta 5](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.5/airplayn-2.0.0-beta.5-linux-amd64.deb) | Ubuntu 24.04, Debian 13 or newer, 64-bit Intel or AMD |
 
-On a Mac, Airplayn 1.3 is the finished version. Airplayn 2.0 is new and still being tested. [What's known to be missing or untested](notes/2.0.0-beta.3.md)
+On a Mac, Airplayn 1.3 is the finished version. Airplayn 2.0 is new and still being tested. [What's known to be missing or untested](notes/2.0.0-beta.5.md)
 
 ## Install
 
@@ -26,16 +26,17 @@ On a Mac, Airplayn 1.3 is the finished version. Airplayn 2.0 is new and still be
 **Linux.** In the folder you downloaded it to, run:
 
 ```sh
-sudo apt install ./airplayn-2.0.0-beta.3-linux-amd64.deb
+sudo apt install ./airplayn-2.0.0-beta.5-linux-amd64.deb
 ```
 
-To check a download, compare its SHA-256 with the one in its notes: [1.3](notes/1.3.md), [2.0 beta 3](notes/2.0.0-beta.3.md).
+To check a download, compare its SHA-256 with the one in its notes: [1.3](notes/1.3.md), [2.0 beta 5](notes/2.0.0-beta.5.md).
 
 ## Privacy
 
 - No accounts, ads or analytics. Your history stays on your computer.
 - By default, Airplayn only uses the internet through a VPN and stops if it drops. You can choose your normal connection on the welcome screen or in Settings.
 - Your AIOStreams link is kept in your system's own password store, never written to the log, and never given to guests.
+- Airplayn 2.0 looks at this page's releases on GitHub to tell you about new versions. You can turn that off in Settings.
 - Titles and artwork come from Stremio's public catalog, and the in-theaters list comes from Wikipedia.
 - In Watch Together, messages pass through public relays that can't read them. When someone shares a stream, the video goes straight between your computers, encrypted, or through a relay run by [iroh](https://www.iroh.computer) that can't see it. The person sharing and their guests can see each other's IP address: the VPN's if you use one, otherwise your home's.
 
