@@ -17,7 +17,21 @@ On a Mac, Airplayn 1.3 is the finished version. Airplayn 2.0 is new and still be
 
 ## Install
 
-**Mac.** Open the download and drag Airplayn into Applications. The first time you open it, macOS says it can't verify it, because it isn't signed with a paid Apple Developer account. Click **Done**, then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. If macOS asks to find devices on your local network, allow it, or your Apple TV won't show up.
+**Mac.** Open the download and drag Airplayn into Applications. The first time you open it, macOS says it can't verify it, because it isn't signed with a paid Apple Developer account. You only need to do this once:
+
+1. Open Airplayn. When macOS stops it, click **Done**, not Move to Trash.
+
+   <img src="images/mac-1-done.png" alt="Drawing of the macOS message, with the Done button marked" width="480">
+2. Within an hour, open **System Settings > Privacy & Security**, scroll down to **Security** and click **Open Anyway**.
+
+   <img src="images/mac-2-settings.png" alt="Drawing of Privacy & Security in System Settings, with the Open Anyway button marked" width="480">
+3. Click **Open Anyway** once more, and use Touch ID or your Mac's password.
+
+   <img src="images/mac-3-open.png" alt="Drawing of the last message, with the Open Anyway button marked" width="480">
+
+These are drawings, so the windows on your Mac look a little different, and their exact words depend on your version of macOS.
+
+If macOS asks to find devices on your local network, allow it, or your Apple TV won't show up.
 
 **Mac preview.** It installs the same way, as **Airplayn 2**, next to Airplayn 1.3. The first time it opens, it copies your history, My List, settings and AIOStreams link from 1.3, and leaves 1.3 as it was. macOS may ask if it can read the saved link.
 
