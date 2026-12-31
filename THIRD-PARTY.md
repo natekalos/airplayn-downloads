@@ -2,7 +2,7 @@
 
 ## Source code of ffmpeg
 
-Every download here contains ffmpeg and ffprobe 8.1.3-2, unmodified, in Jellyfin's portable build. They are licensed under the [GNU GPL version 3](licenses/GPL-3.0.txt). Their source code, with the build scripts that fetch and build the libraries inside them, is free to download:
+The Mac, Windows and Linux downloads contain ffmpeg and ffprobe 8.1.3-2, unmodified, in Jellyfin's portable build. They are licensed under the [GNU GPL version 3](licenses/GPL-3.0.txt). Their source code, with the build scripts that fetch and build the libraries inside them, is free to download:
 
 - Source code: https://github.com/jellyfin/jellyfin-ffmpeg/tree/v8.1.3-2
 - As one file: https://github.com/jellyfin/jellyfin-ffmpeg/archive/refs/tags/v8.1.3-2.tar.gz
@@ -34,3 +34,13 @@ The interface is made with [Slint](https://slint.dev), used under its royalty-fr
 The Rust libraries inside the app are listed in the app's own license folder, with their license texts: `licenses` beside the app on Windows, `/usr/share/doc/airplayn` on Linux, and `Contents/Resources/licenses` inside Airplayn 2 on a Mac (Control-click the app and choose **Show Package Contents**).
 
 One of them, option-ext 0.2.0, is under the Mozilla Public License 2.0. It is unmodified, and its source code is at https://crates.io/crates/option-ext/0.2.0.
+
+## Airplayn 2.0 for iPhone (preview)
+
+| Program | License | Source code |
+|---|---|---|
+| FFmpeg 8.1.4, without its GPL parts, as the separate library `AirplaynFF.framework`. You may replace it with your own build. | [LGPL version 2.1](licenses/LGPL-2.1.txt) or later | [airplayn-ios-ffmpeg-8.1.4-source.tar.gz](https://github.com/natekalos/airplayn-downloads/releases/download/v2.0.0-beta.6/airplayn-ios-ffmpeg-8.1.4-source.tar.gz), with steps for replacing it. FFmpeg itself is unchanged: https://github.com/FFmpeg/FFmpeg/tree/n8.1.4 |
+| OpenSSL 4.1.0 | [Apache License 2.0](licenses/Apache-2.0-OpenSSL.txt) | https://github.com/openssl/openssl/tree/openssl-4.1.0 |
+| Slint, Inter and Framework7 Icons | As for Windows, Linux and Mac | Above |
+
+You may change Airplayn for your own use and reverse engineer it to fix problems with such changes. The Rust libraries inside the app are listed in `Payload/Airplayn.app/licenses` in the download, with their license texts.
